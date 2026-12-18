@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 import unittest
 
-SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "app-audit-pro" / "scripts"
+SCRIPTS = Path(__file__).resolve().parents[1] / "skills" / "appxray" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 try:
     import modelo

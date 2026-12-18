@@ -1,9 +1,9 @@
 ---
-name: app-audit-pro
+name: appxray
 description: Audite e melhore apps, sites, APIs e PWAs com evidências e testes de regressão. Use para revisão defensiva de segurança e qualidade, auditoria visual ou funcional, diagnóstico de jornadas e pagamentos, correções de achados, comparação de versões ou decisão pré-publicação. Não acione para toda mudança rotineira de código.
 ---
 
-# App Audit Pro
+# AppXRay
 
 Responda no idioma de quem pediu. Dê primeiro a conclusão que afeta a decisão do responsável pelo produto. Identifique versão, ambiente e limites da análise. Preserve a identidade visual e as regras de negócio aprovadas.
 

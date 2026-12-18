@@ -9,7 +9,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import MagicMock, patch
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills" / "app-audit-pro" / "scripts" / "inventario.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills" / "appxray" / "scripts" / "inventario.py"
 SPEC = importlib.util.spec_from_file_location("inventario", SCRIPT)
 inv = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(inv)

@@ -7,7 +7,7 @@ import sys
 import tempfile
 import unittest
 
-SKILL = Path(__file__).resolve().parents[1] / "skills" / "app-audit-pro"
+SKILL = Path(__file__).resolve().parents[1] / "skills" / "appxray"
 CLI = SKILL / "scripts" / "auditar.py"
 
 

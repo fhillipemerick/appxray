@@ -1,6 +1,8 @@
-# App Audit Pro
+# AppXRay
 
-**Uma skill para o Codex avaliar sites, aplicativos, PWAs e APIs, implementar correções autorizadas e conferir se elas funcionaram.** Em português do Brasil.
+**O raio-X do seu aplicativo.**
+
+Com o AppXRay, o Codex avalia sites, aplicativos, PWAs e APIs, implementa as correções que você autorizar e verifica se elas funcionaram. Tudo em português do Brasil.
 
 **320 critérios** · **20 áreas** · **40 itens na amostra rápida** · **6 modos** · **Relatório HTML local**
 
@@ -8,11 +10,11 @@ Comece com uma tarefa que importa para seu produto. Por exemplo, uma loja precis
 
 ## Instalação
 
-No Codex com o instalador de skills, peça em uma conversa
+Cole este pedido em uma conversa no Codex com o instalador de skills.
 
-> Use $skill-installer para instalar a skill de https://github.com/fhillipemerick/app-audit-pro/tree/main/skills/app-audit-pro
+> Use $skill-installer para instalar a skill de https://github.com/fhillipemerick/appxray/tree/main/skills/appxray
 
-Ou baixe o repositório e copie somente a pasta [skills/app-audit-pro](skills/app-audit-pro) para a pasta de skills pessoais. Para uma instalação padrão, o arquivo principal deve ficar em `~/.codex/skills/app-audit-pro/SKILL.md`. Se usar `CODEX_HOME`, coloque a pasta em `$CODEX_HOME/skills`. Preserve cópias anteriores se estiver atualizando. Abra uma nova sessão e, se necessário, reinicie o Codex.
+Ou baixe o repositório e copie somente a pasta [skills/appxray](skills/appxray) para a pasta de skills pessoais. Para uma instalação padrão, o arquivo principal deve ficar em `~/.codex/skills/appxray/SKILL.md`. Se usar `CODEX_HOME`, coloque a pasta em `$CODEX_HOME/skills`. Preserve cópias anteriores se estiver atualizando. Abra uma nova sessão e, se necessário, reinicie o Codex.
 
 O inventário, o registro de resultados e o relatório usam **Python 3.10+**, apenas com a biblioteca padrão. As verificações do projeto podem precisar de navegador, ferramentas da aplicação, contas de teste e acesso autorizado às configurações. Sem esses recursos a skill identifica as limitações e permite registrar a avaliação manualmente.
 
@@ -22,30 +24,30 @@ Abra o projeto no Codex e use um dos pedidos abaixo.
 
 | Modo | Exemplo |
 |---|---|
-| Rápida | `$app-audit-pro Faça uma auditoria rápida desta versão. Mostre os riscos prioritários e gere o painel HTML sem alterar o projeto.` |
-| Completa | `$app-audit-pro Audite as 20 áreas, incluindo regras próprias do negócio. Registre as evidências disponíveis e o que ficou pendente.` |
-| Correção | `$app-audit-pro Corrija localmente o achado 05.09 do relatório anexado. Preserve os dados e crie testes de regressão. Não publique.` |
-| Reteste | `$app-audit-pro Reteste as correções da versão atual e valide também os fluxos relacionados.` |
-| Pré-publicação | `$app-audit-pro Avalie a versão candidata e indique o que impede a publicação.` |
-| Comparação | `$app-audit-pro Compare as duas avaliações anexadas. Separe correções comprovadas, regressões e mudanças de escopo.` |
+| Rápida | `$appxray Faça uma auditoria rápida desta versão. Mostre os riscos prioritários e gere o painel HTML sem alterar o projeto.` |
+| Completa | `$appxray Audite as 20 áreas, incluindo regras próprias do negócio. Registre as evidências disponíveis e o que ficou pendente.` |
+| Correção | `$appxray Corrija localmente o achado 05.09 do relatório anexado. Preserve os dados e crie testes de regressão. Não publique.` |
+| Reteste | `$appxray Reteste as correções da versão atual e valide também os fluxos relacionados.` |
+| Pré-publicação | `$appxray Avalie a versão candidata e indique o que impede a publicação.` |
+| Comparação | `$appxray Compare as duas avaliações anexadas. Separe correções comprovadas, regressões e mudanças de escopo.` |
 
 ## O que está incluído
 
 | Catálogo | Áreas |
 |---|---|
-| [Acesso e dados](skills/app-audit-pro/references/base.tsv) | 01 Segurança · 02 Banco de dados · 03 Credenciais |
-| [Serviços](skills/app-audit-pro/references/servicos.tsv) | 04 Pagamentos · 05 Integrações · 18 SEO · 19 Escalabilidade e custos · 20 IA |
-| [Experiência](skills/app-audit-pro/references/produto.tsv) | 06 Desempenho · 07 Responsividade · 08 Design · 09 Experiência do usuário · 10 Acessibilidade · 11 Funcionamento |
-| [Operação](skills/app-audit-pro/references/operacao.tsv) | 12 Código · 13 Dependências · 14 Infraestrutura · 15 Backup e recuperação · 16 Monitoramento · 17 Privacidade |
+| [Acesso e dados](skills/appxray/references/base.tsv) | 01 Segurança · 02 Banco de dados · 03 Credenciais |
+| [Serviços](skills/appxray/references/servicos.tsv) | 04 Pagamentos · 05 Integrações · 18 SEO · 19 Escalabilidade e custos · 20 IA |
+| [Experiência](skills/appxray/references/produto.tsv) | 06 Desempenho · 07 Responsividade · 08 Design · 09 Experiência do usuário · 10 Acessibilidade · 11 Funcionamento |
+| [Operação](skills/appxray/references/operacao.tsv) | 12 Código · 13 Dependências · 14 Infraestrutura · 15 Backup e recuperação · 16 Monitoramento · 17 Privacidade |
 
-Cada verificação tem um identificador, uma condição a avaliar, uma evidência esperada e uma prioridade inicial. É possível acrescentar regras próprias por produto, comparar revisões e manter o histórico de correções. Consulte os [35 fundamentos](skills/app-audit-pro/references/fundamentos.md), os [roteiros de avaliação](skills/app-audit-pro/references/roteiros.md) e o [guia de registros e notas](skills/app-audit-pro/references/registros.md).
+Cada verificação tem um identificador, uma condição a avaliar, uma evidência esperada e uma prioridade inicial. É possível acrescentar regras próprias por produto, comparar revisões e manter o histórico de correções. Consulte os [35 fundamentos](skills/appxray/references/fundamentos.md), os [roteiros de avaliação](skills/appxray/references/roteiros.md) e o [guia de registros e notas](skills/appxray/references/registros.md).
 
 ## Uso dos utilitários
 
 Na raiz deste repositório, liste os critérios de pagamentos e integrações e execute os testes internos com exemplos fictícios.
 
 ```sh
-python -B skills/app-audit-pro/scripts/auditar.py catalogo --areas 4,5 --modo rapida
+python -B skills/appxray/scripts/auditar.py catalogo --areas 4,5 --modo rapida
 python -B -m unittest discover -s tests -v
 ```
 

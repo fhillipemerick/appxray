@@ -7,7 +7,7 @@ CSS = """
 overflow-wrap:anywhere} main,header>div{width:min(1130px,92%);margin:auto}header{background:#102c3d;color:#fff;
 padding:36px 0 28px;border-bottom:5px solid #31c3a6}h1{font-size:clamp(1.7rem,5vw,3rem);margin:10px 0;
 letter-spacing:-.035em;line-height:1.15}h2{margin:32px 0 10px;font-size:1.35rem}h3,p{margin:6px 0}
-.tag{color:#8debd8;font-size:.82rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.tag{color:#8debd8;font-size:.93rem;font-weight:800;letter-spacing:.04em}
 .meta{color:#d3e4ea;font-size:.95rem}nav{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.9rem;padding-top:12px}
 nav a{color:#fff} a{color:#055968;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #ca680a;outline-offset:3px}
 .block,.tiles>div,details,article{border:1px solid #d5e1e8;background:white;border-radius:14px;padding:16px;
@@ -49,8 +49,8 @@ def painel(doc):
     partes = [f"""<!doctype html><html lang="pt-BR"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>{titulo} · {h(doc['versao'])} · {h(doc['ambiente'])} · App Audit Pro</title><style>{CSS}</style>
-<header id="inicio"><div><div class="tag">App Audit Pro · {modo}</div><h1>{titulo}</h1>
+<title>{titulo} · {h(doc['versao'])} · {h(doc['ambiente'])} · AppXRay</title><style>{CSS}</style>
+<header id="inicio"><div><div class="tag">AppXRay · {modo}</div><h1>{titulo}</h1>
 <p class="meta">{h(doc['versao'])} · {h(doc['ambiente'])} · {h(atualizado)}</p><p>{h(doc['escopo'])}</p>
 <nav><a href="#plano">Plano de ação</a><a href="#areas">Áreas</a><a href="#evidencias">Evidências</a>
 <a href="#metodo">Método</a></nav></div></header><main><div class="tiles">"""]
@@ -123,8 +123,8 @@ def comparativo(antes, depois, dif):
     saida = [f"""<!doctype html><html lang="pt-BR"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>{titulo} · Comparação</title><style>{CSS}</style>
-<header><div><div class="tag">App Audit Pro · Comparação</div><h1>{titulo}</h1>
+<title>{titulo} · Comparação · AppXRay</title><style>{CSS}</style>
+<header><div><div class="tag">AppXRay · Comparação</div><h1>{titulo}</h1>
 <p>Compare evidências equivalentes antes de concluir que houve uma regressão ou uma correção.</p>
 </div></header><main><div class="grid" style="margin-top:20px">"""]
     for nome, doc in (("Anterior", antes), ("Atual", depois)):

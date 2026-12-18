@@ -1,4 +1,0 @@
-interface:
-  display_name: "App Audit Pro"
-  short_description: "Audite apps e sites, corrija falhas e valide a publicação"
-  default_prompt: "Use $app-audit-pro para auditar este projeto e priorizar melhorias com evidências, sem alterar o aplicativo."

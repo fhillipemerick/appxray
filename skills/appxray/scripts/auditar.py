@@ -1,4 +1,4 @@
-"""CLI offline do App Audit Pro. Python 3.10 ou superior."""
+"""CLI offline do AppXRay. Python 3.10 ou superior."""
 import argparse
 import json
 from pathlib import Path

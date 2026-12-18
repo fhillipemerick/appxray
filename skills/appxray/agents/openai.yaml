@@ -1,0 +1,4 @@
+interface:
+  display_name: "AppXRay"
+  short_description: "Audite apps e sites, corrija falhas e valide a publicação"
+  default_prompt: "Use $appxray para auditar este projeto e priorizar melhorias com evidências, sem alterar o aplicativo."
