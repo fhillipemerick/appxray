@@ -10,27 +10,29 @@ Comece com uma tarefa que importa para seu produto. Por exemplo, uma loja precis
 
 ## Instalação
 
+**[Baixar o AppXRay em ZIP](https://raw.githubusercontent.com/fhillipemerick/appxray/main/downloads/appxray.zip)**. O mesmo pacote serve para Codex, Claude Code e Claude no navegador.
+
 ### Codex
 
 Cole este pedido em uma conversa no Codex com o instalador de skills.
 
 > Use $skill-installer para instalar a skill de https://github.com/fhillipemerick/appxray/tree/main/skills/appxray
 
-Ou baixe o repositório e copie somente a pasta [skills/appxray](skills/appxray) para a pasta de skills pessoais. Para uma instalação padrão, o arquivo principal deve ficar em `~/.codex/skills/appxray/SKILL.md`. Se usar `CODEX_HOME`, coloque a pasta em `$CODEX_HOME/skills`. Preserve cópias anteriores se estiver atualizando. Abra uma nova sessão e, se necessário, reinicie o Codex.
+Para instalar manualmente, extraia a pasta `appxray` do ZIP em `~/.codex/skills/`. O arquivo principal deve ficar em `~/.codex/skills/appxray/SKILL.md`. Se usar `CODEX_HOME`, coloque a pasta em `$CODEX_HOME/skills`. Preserve cópias anteriores se estiver atualizando. Abra uma nova sessão e, se necessário, reinicie o Codex. Use `$appxray` no projeto.
 
 ### Claude Code
 
-1. [Baixe o repositório](https://github.com/fhillipemerick/appxray/archive/refs/heads/main.zip) e extraia a pasta.
-2. Copie [`skills/appxray`](skills/appxray) para `~/.claude/skills/appxray` para uso pessoal ou para `.claude/skills/appxray` na raiz do projeto.
+1. Baixe o ZIP e extraia a pasta `appxray`.
+2. Coloque a pasta em `~/.claude/skills/` para uso pessoal ou em `.claude/skills/` na raiz do projeto.
 3. Abra o projeto no Claude Code e execute `/appxray` seguido do pedido.
 
 [Instalação de skills no Claude Code](https://code.claude.com/docs/en/skills).
 
 ### Claude no navegador
 
-1. Extraia o ZIP do repositório e compacte somente a pasta [`skills/appxray`](skills/appxray). O novo ZIP deve ter `appxray/SKILL.md` e as pastas `references` e `scripts` dentro de `appxray/`.
-2. Ative a execução de código e a criação de arquivos nas configurações do Claude.
-3. Importe o ZIP no menu de skills. Em seguida, envie os arquivos relevantes do seu projeto e peça ao Claude para usar o AppXRay.
+1. Ative a execução de código e a criação de arquivos nas configurações do Claude.
+2. Importe o arquivo `appxray.zip` diretamente no menu de skills.
+3. Envie os arquivos relevantes do seu projeto e peça ao Claude para usar o AppXRay.
 
 [Importação de skills no Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
