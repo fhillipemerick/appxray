@@ -2,13 +2,15 @@
 
 **O raio-X do seu aplicativo.**
 
-Com o AppXRay, o Codex avalia sites, aplicativos, PWAs e APIs, implementa as correções que você autorizar e verifica se elas funcionaram. Tudo em português do Brasil.
+O AppXRay é uma skill de auditoria para **Codex e Claude**. Avalie sites, aplicativos, PWAs e APIs, priorize melhorias com base nas evidências e verifique se as correções funcionaram. Tudo em português do Brasil.
 
 **320 critérios** · **20 áreas** · **40 itens na amostra rápida** · **6 modos** · **Relatório HTML local**
 
-Comece com uma tarefa que importa para seu produto. Por exemplo, uma loja precisa permitir que o cliente retome uma compra interrompida sem gerar uma segunda cobrança. A skill ajuda o Codex a encontrar a regra, examinar as evidências, testar os estados em ambiente isolado e propor ou implementar ajustes. A avaliação mostra o que funcionou, o que falhou e o que ainda precisa de verificação.
+Comece com uma tarefa que importa para seu produto. Por exemplo, uma loja precisa permitir que o cliente retome uma compra interrompida sem gerar uma segunda cobrança. A skill orienta a revisão das regras, das evidências e dos testes em ambiente isolado. A avaliação mostra o que funcionou, o que falhou e o que ainda precisa de verificação.
 
 ## Instalação
+
+### Codex
 
 Cole este pedido em uma conversa no Codex com o instalador de skills.
 
@@ -16,11 +18,31 @@ Cole este pedido em uma conversa no Codex com o instalador de skills.
 
 Ou baixe o repositório e copie somente a pasta [skills/appxray](skills/appxray) para a pasta de skills pessoais. Para uma instalação padrão, o arquivo principal deve ficar em `~/.codex/skills/appxray/SKILL.md`. Se usar `CODEX_HOME`, coloque a pasta em `$CODEX_HOME/skills`. Preserve cópias anteriores se estiver atualizando. Abra uma nova sessão e, se necessário, reinicie o Codex.
 
+### Claude Code
+
+1. [Baixe o repositório](https://github.com/fhillipemerick/appxray/archive/refs/heads/main.zip) e extraia a pasta.
+2. Copie [`skills/appxray`](skills/appxray) para `~/.claude/skills/appxray` para uso pessoal ou para `.claude/skills/appxray` na raiz do projeto.
+3. Abra o projeto no Claude Code e execute `/appxray` seguido do pedido.
+
+[Instalação de skills no Claude Code](https://code.claude.com/docs/en/skills).
+
+### Claude no navegador
+
+1. Extraia o ZIP do repositório e compacte somente a pasta [`skills/appxray`](skills/appxray). O novo ZIP deve ter `appxray/SKILL.md` e as pastas `references` e `scripts` dentro de `appxray/`.
+2. Ative a execução de código e a criação de arquivos nas configurações do Claude.
+3. Importe o ZIP no menu de skills. Em seguida, envie os arquivos relevantes do seu projeto e peça ao Claude para usar o AppXRay.
+
+[Importação de skills no Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+O AppXRay foi testado no Codex. A estrutura do pacote segue o formato de skills do Claude e os scripts foram validados localmente. O teste de uma auditoria dentro do Claude ainda está pendente.
+
+### Requisitos para gerar o relatório
+
 O inventário, o registro de resultados e o relatório usam **Python 3.10+**, apenas com a biblioteca padrão. As verificações do projeto podem precisar de navegador, ferramentas da aplicação, contas de teste e acesso autorizado às configurações. Sem esses recursos a skill identifica as limitações e permite registrar a avaliação manualmente.
 
 ## Primeira auditoria
 
-Abra o projeto no Codex e use um dos pedidos abaixo.
+Abra o projeto no Codex ou no Claude Code e use um dos pedidos abaixo. No Claude Code, use `/appxray` como comando. No navegador, comece com “Use a skill AppXRay” seguido do pedido.
 
 | Modo | Exemplo |
 |---|---|
@@ -51,7 +73,7 @@ python -B skills/appxray/scripts/auditar.py catalogo --areas 4,5 --modo rapida
 python -B -m unittest discover -s tests -v
 ```
 
-O comando `inventario` identifica indícios locais de tecnologia sem iniciar o aplicativo. O comando `iniciar` cria um plano inteiramente pendente. O Codex conduz a análise e os testes com os recursos disponíveis. Os demais utilitários validam os registros, comparam medições e geram um painel autônomo que abre no navegador sem acessar serviços externos.
+O comando `inventario` identifica indícios locais de tecnologia sem iniciar o aplicativo. O comando `iniciar` cria um plano inteiramente pendente. A análise e os testes usam os recursos disponíveis no ambiente. Os demais utilitários validam os registros, comparam medições e geram um painel autônomo que abre no navegador sem acessar serviços externos.
 
 ## Como interpretar
 
